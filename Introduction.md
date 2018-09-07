@@ -1,4 +1,12 @@
 ```
+while expr {
+  ...
+}
+```
+
+Everything you would expect in other languages.
+
+```
 for var = start, end { 
   ...
 }
