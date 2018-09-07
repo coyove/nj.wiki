@@ -1,4 +1,28 @@
 ```
+for var = start, end { 
+  ...
+}
+```
+
+Evaluate `var` from `start` included to `end` excluded.
+
+```
+for var = start, step, end {
+  ...
+}
+```
+
+Evaluate `var` from `start` to `end` with `step`, `end` is *included*.
+
+```
+while expr continue = cexpr {
+  ...
+}
+```
+
+`cexpr` will be evaluated every time `continue` is called inside while.
+
+```
 switch expr {
   case expr1: ... // expr == expr1
   case expr2: ... // expr == expr2
@@ -6,6 +30,6 @@ switch expr {
 }
 ```
 
-1. `break` and `continue` shall not be used inside switch.
-2. `expr` is evaluated only once: before entering the switch.
-3. `expr1`, `expr2`, etc. will be evaluated sequentially, if `expr == expr1`, then `expr2` will not be touched. 
+1. Switch statement is transparent to `break` and `continue` because it's just a syntax sugar of if-else.
+2. `expr` is evaluated only once before entering the switch, then its value will be compared with every case.
+3. `expr1`, `expr2` ... will be evaluated sequentially. If `expr == expr1`, then `expr2` will not be touched.
