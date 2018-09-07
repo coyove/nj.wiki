@@ -1,3 +1,4 @@
+### while
 ```
 while expr {
   ...
@@ -6,6 +7,7 @@ while expr {
 
 Everything you would expect in other languages.
 
+### for
 ```
 for var = start, end { 
   ...
@@ -14,6 +16,7 @@ for var = start, end {
 
 Evaluate `var` from `start` included to `end` excluded.
 
+### for-step
 ```
 for var = start, step, end {
   ...
@@ -22,6 +25,7 @@ for var = start, step, end {
 
 Evaluate `var` from `start` to `end` with `step`, `end` is *included*.
 
+### advanced-while
 ```
 while expr continue = cexpr {
   ...
@@ -30,6 +34,7 @@ while expr continue = cexpr {
 
 `cexpr` will be evaluated every time `continue` is called inside while.
 
+### switch
 ```
 switch expr {
   case expr1: ... // expr == expr1
