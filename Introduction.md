@@ -41,6 +41,8 @@ for k, v = { 1, 2, 3 } {
 ```
 while expr, cexpr {
   ...
+  continue
+  ...
 }
 ```
 
@@ -58,3 +60,16 @@ switch expr {
 1. Switch statement is transparent to `break` and `continue` because it's just a syntax sugar of if-else.
 2. `expr` is evaluated only once before entering the switch, then its value will be compared with every case.
 3. `expr1`, `expr2` ... will be evaluated sequentially. If `expr == expr1`, then `expr2` will not be touched.
+
+### assert
+```
+assert 0
+assert 0 "failed message"
+```
+
+### fun
+```
+fun foo(a, b) {
+  ...
+}
+```
