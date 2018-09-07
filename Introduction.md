@@ -39,7 +39,7 @@ for k, v = { 1, 2, 3 } {
 
 ### advanced-while
 ```
-while expr continue = cexpr {
+while expr, cexpr {
   ...
 }
 ```
