@@ -25,6 +25,18 @@ for var = start, step, end {
 
 Evaluate `var` from `start` to `end` with `step`, `end` is *included*.
 
+### foreach
+```
+for k, v = { 1, 2, 3 } {
+  ...
+}
+```
+
+1. Iterate over a map, an array, or the combination of them.
+2. `k` is the key for map, index for array.
+3. `v` is the value
+4. str can be treated as array.
+
 ### advanced-while
 ```
 while expr continue = cexpr {
